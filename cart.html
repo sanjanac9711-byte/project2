@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Cart - Saniglam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">💄 Saniglam</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html" class="active">🛒 Cart</a>
+    </nav>
+  </header>
+
+  <!-- Cart Section -->
+  <section class="cart">
+    <h1>Your Shopping Cart</h1>
+    <p>Review your selected Saniglam products before checkout 💕</p>
+
+    <div class="cart-container">
+      <table class="cart-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Total</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="cart-items">
+          <!-- Products dynamically appear here -->
+        </tbody>
+      </table>
+
+      <div class="cart-summary">
+        <h2>Cart Summary</h2>
+        <p><strong>Subtotal:</strong> ₹<span id="subtotal">0</span></p>
+        <button id="checkout-btn">Proceed to Checkout</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Saniglam | Beauty begins here 💕</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

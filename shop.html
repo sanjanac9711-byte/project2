@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - GlamAura Makeup Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">💄 Saniglam</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">🛒 Cart</a>
+    </nav>
+  </header>
+
+  <!-- Shop Section -->
+  <section class="shop">
+    <div class="search-container">
+  <input type="text" id="searchBar" placeholder="Search your favorite makeup..." onkeyup="searchProducts()">
+</div>
+
+    <h1>Our Makeup Collection</h1>
+    <p>Explore 100+ trending beauty products and find your perfect match.</p>
+
+    <div class="product-grid">
+      <!-- Example Product Cards (you can duplicate to make 100+) -->
+      <div class="product-card">
+  <img src="Image/matte lipstick saniglam.jpeg" alt="Matte Lipstick">
+  <h3>Matte Lipstick</h3>
+  <p>₹499</p>
+  <button>Add to Cart</button>
+  <button class="wishlist-btn" onclick="addToWishlist('Matte Lipstick', '₹499', '/Image/Matte Lipstick.jpeg')">❤️ Wishlist</button>
+</div>
+
+
+      <div class="product-card">
+        <img src="Image/Liquid Foundation.jpeg" alt="Liquid Foundation">
+        <h3>Liquid Foundation</h3>
+        <p>₹799</p>
+          <button>Add to Cart</button>
+        <button class="wishlist-btn" onclick="addToWishlist('Liquid Foundation', '799', '/Image/Liqui Foundation/.jpeg')">❤️ Wishlist</button>
+</div>
+
+      <div class="product-card">
+        <img src="Image/Eyeshadow Palette.jpeg" alt="Eyeshadow Palette">
+        <h3>Eyeshadow Palette</h3>
+        <p>₹999</p>
+        <button>Add to Cart</button>
+          <button class="wishlist-btn" onclick="addToWishlist('Eyeshadow Palette', '799', '/Image/Eyeshadow Palette/.jpeg')">❤️ Wishlist</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Image/Rose Blush.jpeg" alt="Blush">
+        <h3>Rose Blush</h3>
+        <p>₹499</p>
+        <button>Add to Cart</button>
+        <button class="wishlist-btn" onclick="addToWishlist('Eyeshadow Palette', '799', '/Image/Eyeshadow Palette/.jpeg')">❤️ Wishlist</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Image/HD Concealer.jpeg" alt="Concealer">
+        <h3>HD Concealer</h3>
+        <p>₹699</p>
+        <button>Add to Cart</button>
+        <button class="wishlist-btn" onclick="addToWishlist('Eyeshadow Palette', '799', '/Image/Eyeshadow Palette/.jpeg')">❤️ Wishlist</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Image/Volume Mascara.jpeg" alt="Mascara">
+        <h3>Volume Mascara</h3>
+        <p>₹599</p>
+        <button>Add to Cart</button>
+        <button class="wishlist-btn" onclick="addToWishlist('Eyeshadow Palette', '799', '/Image/Eyeshadow Palette/.jpeg')">❤️ Wishlist</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Image/Shimmer Highlighter.jpeg" alt="Highlighter">
+        <h3>Shimmer Highlighter</h3>
+        <p>₹749</p>
+        <button>Add to Cart</button>
+        <button class="wishlist-btn" onclick="addToWishlist('Shimmer Highlighter', '749', '/Image/Shimmer Highlighter/.jpeg')">❤️ Wishlist</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Image/Glossy Nail Polish.jpeg" alt="Nail Polish">
+        <h3>Glossy Nail Polish</h3>
+        <p>₹199</p>
+        <button>Add to Cart</button>
+        <button class="wishlist-btn" onclick="addToWishlist('Nail Polish', '199', '/Image/Nail Polish/.jpeg')">❤️ Wishlist</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Image/Lipgloss.jpeg" alt="Lip Gloss">
+        <h3>Lip Gloss</h3>
+        <p>₹399</p>
+        <button>Add to Cart</button>
+        <button class="wishlist-btn" onclick="addToWishlist('Lip Gloss', '399', '/Image/Lip Gloss/.jpeg')">❤️ Wishlist</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Image/Waterproof Eyeliner.jpeg" alt="Eyeliner">
+        <h3>Waterproof Eyeliner</h3>
+        <p>₹299</p>
+        <button>Add to Cart</button>
+        <button class="wishlist-btn" onclick="addToWishlist('Waterproof Eyeliner', '299', '/Image/Waterproof Eyeliner/.jpeg')">❤️ Wishlist</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Saniglam | Beauty begins here 💕</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
